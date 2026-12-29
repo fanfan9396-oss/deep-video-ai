@@ -2,6 +2,8 @@
 
 参照华为应用市场《Deep视频生成AI》的功能与视觉方向制作的 Web 演示版。深色流光界面、手机壳式布局，覆盖 AI 视频、AI 绘图、AI 音乐、AI 口播与智能助手五大创作场景。
 
+**在线体验：** https://fanfan9396-oss.github.io/deep-video-ai/
+
 ![Deep视频生成AI 预览](./docs/preview-mobile.png)
 
 ## 已实现
