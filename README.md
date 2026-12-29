@@ -4,6 +4,8 @@
 
 **在线体验：** https://fanfan9396-oss.github.io/deep-video-ai/
 
+**AI 成片：** https://fanfan9396-oss.github.io/deep-video-ai/showcase.mp4
+
 ![Deep视频生成AI 预览](./docs/preview-mobile.png)
 
 ## 已实现
